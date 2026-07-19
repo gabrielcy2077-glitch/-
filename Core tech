@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Core Tech | Suporte Técnico Remoto</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Poppins,sans-serif;
+scroll-behavior:smooth;
+}
+
+body{
+background:#050505;
+color:#fff;
+}
+
+header{
+position:fixed;
+width:100%;
+top:0;
+padding:20px 8%;
+display:flex;
+justify-content:space-between;
+align-items:center;
+background:rgba(0,0,0,.7);
+backdrop-filter:blur(12px);
+z-index:999;
+}
+
+.logo{
+font-size:30px;
+font-weight:700;
+color:#0A6CFF;
+}
+
+nav a{
+color:#fff;
+text-decoration:none;
+margin-left:25px;
+transition:.3s;
+}
+
+nav a:hover{
+color:#0A6CFF;
+}
+
+.hero{
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+text-align:center;
+padding:20px;
+background:linear-gradient(180deg,#050505,#0d1117);
+}
+
+.hero h1{
+font-size:65px;
+}
+
+.hero span{
+color:#0A6CFF;
+}
+
+.hero p{
+margin:20px auto;
+max-width:700px;
+color:#ccc;
+font-size:20px;
+}
+
+.btn{
+display:inline-block;
+padding:16px 35px;
+background:#0A6CFF;
+color:#fff;
+text-decoration:none;
+border-radius:10px;
+font-weight:bold;
+box-shadow:0 0 25px #0A6CFF;
+transition:.3s;
+}
+
+.btn:hover{
+transform:scale(1.05);
+}
+
+section{
+padding:90px 8%;
+}
+
+.titulo{
+text-align:center;
+font-size:40px;
+margin-bottom:50px;
+}
+
+.cards{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:25px;
+}
+
+.card{
+background:#101010;
+padding:30px;
+border-radius:15px;
+border:1px solid #1b1b1b;
+transition:.4s;
+}
+
+.card:hover{
+transform:translateY(-10px);
+box-shadow:0 0 25px #0A6CFF55;
+}
+
+.card h3{
+color:#0A6CFF;
+margin-bottom:10px;
+}
+
+.numeros{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+gap:20px;
+text-align:center;
+}
+
+.numero{
+font-size:45px;
+color:#0A6CFF;
+font-weight:bold;
+}
+
+.depoimentos{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+gap:25px;
+}
+
+.depoimento{
+background:#101010;
+padding:25px;
+border-radius:15px;
+}
+
+footer{
+padding:40px;
+text-align:center;
+background:#000;
+color:#aaa;
+}
+
+.whatsapp{
+position:fixed;
+bottom:20px;
+right:20px;
+background:#25D366;
+padding:18px;
+border-radius:50%;
+font-size:28px;
+text-decoration:none;
+color:white;
+box-shadow:0 0 20px #25D366;
+}
+</style>
+
+</head>
+
+<body>
+
+<header>
+
+<div class="logo">CORE TECH</div>
+
+<nav>
+<a href="#servicos">Serviços</a>
+<a href="#sobre">Diferenciais</a>
+<a href="#clientes">Clientes</a>
+<a href="#contato">Contato</a>
+</nav>
+
+</header>
+
+<section class="hero">
+
+<div>
+
+<h1>Seu PC,<br><span>Nossa Solução.</span></h1>
+
+<p>
+Otimização, reparos, instalação de programas e suporte remoto rápido e seguro.
+</p>
+
+<a class="btn" href="https://wa.me/558173263299">
+💬 Solicitar Atendimento
+</a>
+
+</div>
+
+</section>
+
+<section id="servicos">
+
+<h2 class="titulo">Nossos Serviços</h2>
+
+<div class="cards">
+
+<div class="card">
+<h3>⚡ Otimização</h3>
+<p>Mais velocidade para seu computador.</p>
+</div>
+
+<div class="card">
+<h3>🛠 Reparo do Windows</h3>
+<p>Correção de erros e travamentos.</p>
+</div>
+
+<div class="card">
+<h3>📦 Instalação de Programas</h3>
+<p>Office, drivers, navegadores e mais.</p>
+</div>
+
+<div class="card">
+<h3>🔒 Segurança</h3>
+<p>Remoção de vírus e proteção.</p>
+</div>
+
+<div class="card">
+<h3>🌐 Suporte Remoto</h3>
+<p>Sem sair de casa.</p>
+</div>
+
+<div class="card">
+<h3>🔑 Ativação do Windows</h3>
+<p>Auxílio na ativação com licença válida.</p>
+</div>
+
+</div>
+
+</section>
+
+<section id="sobre">
+
+<h2 class="titulo">Por que escolher a Core Tech?</h2>
+
+<div class="numeros">
+
+<div>
+<div class="numero">300+</div>
+<p>PCs Otimizados</p>
+</div>
+
+<div>
+<div class="numero">98%</div>
+<p>Clientes Satisfeitos</p>
+</div>
+
+<div>
+<div class="numero">24h</div>
+<p>Suporte</p>
+</div>
+
+</div>
+
+</section>
+
+<section id="clientes">
+
+<h2 class="titulo">Avaliações</h2>
+
+<div class="depoimentos">
+
+<div class="depoimento">
+⭐⭐⭐⭐⭐
+<p>"Excelente atendimento."</p>
+</div>
+
+<div class="depoimento">
+⭐⭐⭐⭐⭐
+<p>"Meu computador ficou muito mais rápido."</p>
+</div>
+
+<div class="depoimento">
+⭐⭐⭐⭐⭐
+<p>"Recomendo a Core Tech."</p>
+</div>
+
+</div>
+
+</section>
+
+<section id="contato">
+
+<h2 class="titulo">Fale Conosco</h2>
+
+<div style="text-align:center">
+
+<a class="btn" href="https://wa.me/558173263299">
+Abrir WhatsApp
+</a>
+
+</div>
+
+</section>
+
+<footer>
+
+<h2 style="color:#0A6CFF">CORE TECH</h2>
+
+<p>Suporte Técnico Remoto</p>
+
+<br>
+
+<p>© 2026 Core Tech - Todos os direitos reservados.</p>
+
+</footer>
+
+<a class="whatsapp" href="https://wa.me/558173263299">💬</a>
+
+</body>
+</html>
